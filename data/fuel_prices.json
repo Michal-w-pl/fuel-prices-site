@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-06T14:26:33+00:00",
+  "updated_at": "2026-12-07T17:01:59+00:00",
   "source": {
     "name": "autocentrum.pl",
     "url": "https://www.autocentrum.pl/paliwa/ceny-paliw/"
   },
   "prices": {
-    "pb95": 5.72,
-    "pb98": 6.42,
+    "pb95": 5.7,
+    "pb98": 6.44,
     "on": 6.91,
-    "lpg": 3.99,
+    "lpg": 3.86,
     "electricity": 1.04
   },
   "meta": {
